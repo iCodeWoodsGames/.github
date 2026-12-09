@@ -25,9 +25,7 @@
       <p><strong>Fantasy Roguelite Auto-Battler</strong> · 5-card Tavern Shop, spatial Star-Aura formations, 20 heroes × 40 Lv.3 class promotions, 15-Wave Campaign, Endless Abyss, Daily Seeded Challenge &amp; Fair Async-PvP Arena.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <strong>Play:</strong>
-        <a href="https://icodewoods.itch.io/fate-legion">▶ itch.io (Live)</a> ·
-        <code>CrazyGames / Poki / Playhop (Coming Soon)</code> ·
+        <!-- play:fate-legion --><!-- /play:fate-legion --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Video &amp; Screenshots</a>
       </p>
     </td>
@@ -39,8 +37,7 @@
       <p><strong>2.5D Toy-Box Supermarket Tycoon</strong> · Expand across 6 mega-mall departments (Farm, Bakery, Italian Café, Sushi Hall, Burger Diner &amp; Florist), hire specialist staff &amp; security guards, run Drive-Thru &amp; online deliveries, and climb Iron → Challenger.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <strong>Status:</strong>
-        <code>Playhop / CrazyGames / Poki / itch.io (Launching Soon)</code> ·
+        <!-- play:mini-mart-rush --><!-- /play:mini-mart-rush --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Watch 16:9 Gameplay</a>
       </p>
     </td>
@@ -54,8 +51,7 @@
       <p><strong>Grand Strategy × Real-Time Tactical Battles</strong> · 36 historic cities across Han China, 74 oil-painted heroes, 5 scenarios (194–225 AD), mid-road interceptions, aimed freeze-frame stratagems, Musou ultimates &amp; live champion duels.</p>
       <p><strong>Languages:</strong> EN · 中文</p>
       <p>
-        <strong>Status:</strong>
-        <code>CrazyGames / Poki / itch.io (Launching Soon)</code> ·
+        <!-- play:sanguo-grand-stratagem --><!-- /play:sanguo-grand-stratagem --> ·
         <a href="https://icodewoodsgames.github.io/#games">🖼️ Gallery</a>
       </p>
     </td>
@@ -67,11 +63,7 @@
       <p><strong>Interactive Dating Comedy (Sister Title · <code>oopswifi</code>)</strong> · A laid-off programmer gets drafted as a dating-show contestant while fixing the set's Wi-Fi. 5 heroines, timed choices, viewer comments &amp; 28 endings. Prologue + Ep 1 free.</p>
       <p><strong>Languages:</strong> 简体中文 · 繁體中文 · EN</p>
       <p>
-        <strong>Play:</strong>
-        <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web Free Demo</a> ·
-        <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> ·
-        <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> ·
-        <a href="https://www.newgrounds.com/portal/view/1065689">Newgrounds</a>
+        <!-- play:oops-only-guy --><!-- /play:oops-only-guy -->
       </p>
     </td>
   </tr>
