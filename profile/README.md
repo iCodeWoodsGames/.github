@@ -18,15 +18,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://icodewoods.itch.io/fate-legion">
-        <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/fate-legion-cover.jpg" alt="Fate Legion" />
+      <a href="https://oopswifi.github.io/?ref=icw-github">
+        <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/oops-wifi-cover-en.jpg" alt="Oops! I'm Just Here to Fix the Wi-Fi" />
       </a>
-      <h3>⚔️ Fate Legion · 《命运军团》</h3>
-      <p><strong>Fantasy Roguelite Auto-Battler</strong> · 5-card Tavern Shop, spatial Star-Aura formations, 20 heroes × 40 Lv.3 class promotions, 15-Wave Campaign, Endless Abyss, Daily Seeded Challenge &amp; Fair Async-PvP Arena.</p>
-      <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
+      <h3>💘 Oops! I'm Just Here to Fix the Wi-Fi · 《糟了！我只是来恋综修网线的》</h3>
+      <p><strong>Interactive Dating Comedy (Sister Title · <code>oopswifi</code>)</strong> · A laid-off programmer gets drafted as a dating-show contestant while fixing the set's Wi-Fi. 5 heroines, timed choices, viewer comments &amp; 28 endings. Prologue + Ep 1 free.</p>
+      <p><strong>Languages:</strong> 简体中文 · 繁體中文 · EN</p>
       <p>
-        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://icodewoods.itch.io/fate-legion">▶ itch.io</a> · <a href="https://gamejolt.com/games/fate-legion/1127734">Game Jolt</a> · <code>Coming soon: CrazyGames / GamePix / Y8</code><!-- /play:fate-legion --> ·
-        <a href="https://icodewoodsgames.github.io/#games">🎬 Video &amp; Screenshots</a>
+        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Y8 / Kongregate</code><!-- /play:oops-only-guy -->
       </p>
     </td>
     <td width="50%" valign="top">
@@ -44,6 +43,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://icodewoods.itch.io/fate-legion">
+        <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/fate-legion-cover.jpg" alt="Fate Legion" />
+      </a>
+      <h3>⚔️ Fate Legion · 《命运军团》</h3>
+      <p><strong>Fantasy Roguelite Auto-Battler</strong> · 5-card Tavern Shop, spatial Star-Aura formations, 20 heroes × 40 Lv.3 class promotions, 15-Wave Campaign, Endless Abyss, Daily Seeded Challenge &amp; Fair Async-PvP Arena.</p>
+      <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
+      <p>
+        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://icodewoods.itch.io/fate-legion">▶ itch.io</a> · <a href="https://gamejolt.com/games/fate-legion/1127734">Game Jolt</a> · <code>Coming soon: CrazyGames / GamePix / Y8</code><!-- /play:fate-legion --> ·
+        <a href="https://icodewoodsgames.github.io/#games">🎬 Video &amp; Screenshots</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://icodewoodsgames.github.io/#games">
         <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/sanguo-cover-en.jpg" alt="Three Kingdoms: Grand Stratagem" />
       </a>
@@ -53,17 +64,6 @@
       <p>
         <!-- play:sanguo-grand-stratagem --><strong>Play:</strong> <a href="https://icodewoods.itch.io/three-kingdoms-grand-stratagem">▶ itch.io</a> · <a href="https://www.gamepix.com/play/three-kingdoms-grand-stratagem">GamePix</a> · <a href="https://gamejolt.com/games/three-kingdoms-grand-stratagem/1127532">Game Jolt</a> · <code>Coming soon: CrazyGames / Y8</code><!-- /play:sanguo-grand-stratagem --> ·
         <a href="https://icodewoodsgames.github.io/#games">🖼️ Gallery</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://oopswifi.github.io/?ref=icw-github">
-        <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/oops-wifi-cover-en.jpg" alt="Oops! I'm Just Here to Fix the Wi-Fi" />
-      </a>
-      <h3>💘 Oops! I'm Just Here to Fix the Wi-Fi · 《糟了！我只是来恋综修网线的》</h3>
-      <p><strong>Interactive Dating Comedy (Sister Title · <code>oopswifi</code>)</strong> · A laid-off programmer gets drafted as a dating-show contestant while fixing the set's Wi-Fi. 5 heroines, timed choices, viewer comments &amp; 28 endings. Prologue + Ep 1 free.</p>
-      <p><strong>Languages:</strong> 简体中文 · 繁體中文 · EN</p>
-      <p>
-        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Y8 / Kongregate</code><!-- /play:oops-only-guy -->
       </p>
     </td>
   </tr>
