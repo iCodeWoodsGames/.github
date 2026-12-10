@@ -25,7 +25,7 @@
       <p><strong>Interactive Dating Comedy (Sister Title · <code>oopswifi</code>)</strong> · A laid-off programmer gets drafted as a dating-show contestant while fixing the set's Wi-Fi. 5 heroines, timed choices, viewer comments &amp; 28 endings. Prologue + Ep 1 free.</p>
       <p><strong>Languages:</strong> 简体中文 · 繁體中文 · EN</p>
       <p>
-        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Y8 / Kongregate</code><!-- /play:oops-only-guy -->
+        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Kongregate</code><!-- /play:oops-only-guy -->
       </p>
     </td>
     <td width="50%" valign="top">
@@ -36,7 +36,7 @@
       <p><strong>2.5D Toy-Box Supermarket Tycoon</strong> · Expand across 6 mega-mall departments (Farm, Bakery, Italian Café, Sushi Hall, Burger Diner &amp; Florist), hire specialist staff &amp; security guards, run Drive-Thru &amp; online deliveries, and climb Iron → Challenger.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://icodewoods.itch.io/mini-mart-rush">▶ itch.io</a> · <a href="https://www.gamepix.com/play/mini-mart-rush">GamePix</a> · <a href="https://gamejolt.com/games/mini-mart-rush/1127429">Game Jolt</a> · <code>Coming soon: CrazyGames</code><!-- /play:mini-mart-rush --> ·
+        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://icodewoods.itch.io/mini-mart-rush">▶ itch.io</a> · <a href="https://www.gamepix.com/play/mini-mart-rush">GamePix</a> · <a href="https://gamejolt.com/games/mini-mart-rush/1127429">Game Jolt</a><!-- /play:mini-mart-rush --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Watch 16:9 Gameplay</a>
       </p>
     </td>
