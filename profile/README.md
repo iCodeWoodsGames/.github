@@ -25,7 +25,7 @@
       <p><strong>Interactive Dating Comedy (Sister Title · <code>oopswifi</code>)</strong> · A laid-off programmer gets drafted as a dating-show contestant while fixing the set's Wi-Fi. 5 heroines, timed choices, viewer comments &amp; 28 endings. Prologue + Ep 1 free.</p>
       <p><strong>Languages:</strong> 简体中文 · 繁體中文 · EN</p>
       <p>
-        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Y8 / Kongregate</code><!-- /play:oops-only-guy -->
+        <!-- play:oops-only-guy --><strong>Play:</strong> <a href="https://oopswifi.github.io/?ref=icw-github">▶ Web</a> · <a href="https://icodewoods.itch.io/oops-fix-the-wifi">itch.io</a> · <a href="https://gamejolt.com/games/oops-fix-the-wifi/1125093">Game Jolt</a> · <a href="https://apps.microsoft.com/detail/9NKN2TZDNWVR">Microsoft Store</a> · <code>Coming soon: Kongregate</code><!-- /play:oops-only-guy -->
       </p>
     </td>
     <td width="50%" valign="top">
