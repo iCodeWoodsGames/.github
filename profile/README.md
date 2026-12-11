@@ -62,7 +62,7 @@
       <p><strong>Grand Strategy × Real-Time Tactical Battles</strong> · 36 historic cities across Han China, 74 oil-painted heroes, 5 scenarios (194–225 AD), mid-road interceptions, aimed freeze-frame stratagems, Musou ultimates &amp; live champion duels.</p>
       <p><strong>Languages:</strong> EN · 中文</p>
       <p>
-        <!-- play:sanguo-grand-stratagem --><strong>Play:</strong> <a href="https://icodewoods.itch.io/three-kingdoms-grand-stratagem">▶ itch.io</a> · <a href="https://www.gamepix.com/play/three-kingdoms-grand-stratagem">GamePix</a> · <a href="https://gamejolt.com/games/three-kingdoms-grand-stratagem/1127532">Game Jolt</a> · <code>Coming soon: CrazyGames / Y8</code><!-- /play:sanguo-grand-stratagem --> ·
+        <!-- play:sanguo-grand-stratagem --><strong>Play:</strong> <a href="https://icodewoods.itch.io/three-kingdoms-grand-stratagem">▶ itch.io</a> · <a href="https://www.gamepix.com/play/three-kingdoms-grand-stratagem">GamePix</a> · <a href="https://gamejolt.com/games/three-kingdoms-grand-stratagem/1127532">Game Jolt</a> · <code>Coming soon: Y8</code><!-- /play:sanguo-grand-stratagem --> ·
         <a href="https://icodewoodsgames.github.io/#games">🖼️ Gallery</a>
       </p>
     </td>
