@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://icodewoods.itch.io/fate-legion">
+      <a href="https://icodewoodsgames.github.io/#games">
         <img src="https://raw.githubusercontent.com/iCodeWoodsGames/.github/main/assets/fate-legion-cover.jpg" alt="Fate Legion" />
       </a>
       <h3>⚔️ Fate Legion · 《命运军团》</h3>
