@@ -36,7 +36,7 @@
       <p><strong>2.5D Toy-Box Supermarket Tycoon</strong> · Expand across 6 mega-mall departments (Farm, Bakery, Italian Café, Sushi Hall, Burger Diner &amp; Florist), hire specialist staff &amp; security guards, run Drive-Thru &amp; online deliveries, and climb Iron → Challenger.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://icodewoods.itch.io/mini-mart-rush">▶ itch.io</a> · <a href="https://www.gamepix.com/play/mini-mart-rush">GamePix</a> · <a href="https://gamejolt.com/games/mini-mart-rush/1127429">Game Jolt</a><!-- /play:mini-mart-rush --> ·
+        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://www.gamepix.com/play/mini-mart-rush">▶ GamePix</a><!-- /play:mini-mart-rush --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Watch 16:9 Gameplay</a>
       </p>
     </td>
@@ -50,7 +50,7 @@
       <p><strong>Fantasy Roguelite Auto-Battler</strong> · 5-card Tavern Shop, spatial Star-Aura formations, 20 heroes × 40 Lv.3 class promotions, 15-Wave Campaign, Endless Abyss, Daily Seeded Challenge &amp; Fair Async-PvP Arena.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://icodewoods.itch.io/fate-legion">▶ itch.io</a> · <a href="https://www.gamepix.com/play/fate-legion">GamePix</a> · <a href="https://gamejolt.com/games/fate-legion/1127734">Game Jolt</a> · <code>Coming soon: CrazyGames / Y8</code><!-- /play:fate-legion --> ·
+        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://www.gamepix.com/play/fate-legion">▶ GamePix</a> · <code>Coming soon: CrazyGames / Y8</code><!-- /play:fate-legion --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Video &amp; Screenshots</a>
       </p>
     </td>
@@ -62,7 +62,7 @@
       <p><strong>Grand Strategy × Real-Time Tactical Battles</strong> · 36 historic cities across Han China, 74 oil-painted heroes, 5 scenarios (194–225 AD), mid-road interceptions, aimed freeze-frame stratagems, Musou ultimates &amp; live champion duels.</p>
       <p><strong>Languages:</strong> EN · 中文</p>
       <p>
-        <!-- play:sanguo-grand-stratagem --><strong>Play:</strong> <a href="https://icodewoods.itch.io/three-kingdoms-grand-stratagem">▶ itch.io</a> · <a href="https://www.gamepix.com/play/three-kingdoms-grand-stratagem">GamePix</a> · <a href="https://gamejolt.com/games/three-kingdoms-grand-stratagem/1127532">Game Jolt</a> · <code>Coming soon: Y8</code><!-- /play:sanguo-grand-stratagem --> ·
+        <!-- play:sanguo-grand-stratagem --><strong>Play:</strong> <a href="https://www.gamepix.com/play/three-kingdoms-grand-stratagem">▶ GamePix</a> · <code>Coming soon: Y8</code><!-- /play:sanguo-grand-stratagem --> ·
         <a href="https://icodewoodsgames.github.io/#games">🖼️ Gallery</a>
       </p>
     </td>
