@@ -36,7 +36,7 @@
       <p><strong>2.5D Toy-Box Supermarket Tycoon</strong> · Expand across 6 mega-mall departments (Farm, Bakery, Italian Café, Sushi Hall, Burger Diner &amp; Florist), hire specialist staff &amp; security guards, run Drive-Thru &amp; online deliveries, and climb Iron → Challenger.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://www.gamepix.com/play/mini-mart-rush">▶ GamePix</a><!-- /play:mini-mart-rush --> ·
+        <!-- play:mini-mart-rush --><strong>Play:</strong> <a href="https://www.gamepix.com/play/mini-mart-rush">▶ GamePix</a> · <code>Coming soon: Playgama</code><!-- /play:mini-mart-rush --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Watch 16:9 Gameplay</a>
       </p>
     </td>
