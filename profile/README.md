@@ -50,7 +50,7 @@
       <p><strong>Fantasy Roguelite Auto-Battler</strong> · 5-card Tavern Shop, spatial Star-Aura formations, 20 heroes × 40 Lv.3 class promotions, 15-Wave Campaign, Endless Abyss, Daily Seeded Challenge &amp; Fair Async-PvP Arena.</p>
       <p><strong>Languages:</strong> EN · 中文 · RU · ES · PT-BR</p>
       <p>
-        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://www.gamepix.com/play/fate-legion">▶ GamePix</a> · <code>Coming soon: CrazyGames / Y8</code><!-- /play:fate-legion --> ·
+        <!-- play:fate-legion --><strong>Play:</strong> <a href="https://www.gamepix.com/play/fate-legion">▶ GamePix</a> · <code>Coming soon: CrazyGames / Y8 / Playgama</code><!-- /play:fate-legion --> ·
         <a href="https://icodewoodsgames.github.io/#games">🎬 Video &amp; Screenshots</a>
       </p>
     </td>
